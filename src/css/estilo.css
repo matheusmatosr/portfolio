@@ -578,8 +578,17 @@ input[type="checkbox"] {
     margin: 0 auto;
     padding: 0 50px;
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 24px;
+}
+
+/* 1ª linha: Front-end e Back-end (metade cada); 2ª linha: os outros 3 (um terço cada) */
+.tech-grupo {
+    grid-column: span 2;
+}
+
+.tech-grupo:nth-child(-n+2) {
+    grid-column: span 3;
 }
 
 .tech-grupo {

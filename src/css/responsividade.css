@@ -49,6 +49,16 @@
 
     .tech-grupos {
         padding: 0 30px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tech-grupo,
+    .tech-grupo:nth-child(-n+2) {
+        grid-column: auto;
+    }
+
+    .tech-grupo:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
     }
 
     .contatos .info-contato .computador{
