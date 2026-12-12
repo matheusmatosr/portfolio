@@ -1,15 +1,10 @@
 // Botão Ver Mais
-const escondido = document.getElementById('div-escondido');
+const listaProjetos = document.getElementById('lista-projetos');
 const ver = document.getElementById('ver');
 
 function vermais() {
-    if (getComputedStyle(escondido).display == "none") {
-    escondido.style.display='grid';
-    ver.innerHTML='ver menos';
-    } else {
-        escondido.style.display='none';
-        ver.innerHTML='ver mais';
-    }
+    const aberto = listaProjetos.classList.toggle('aberto');
+    ver.innerHTML = aberto ? 'ver menos' : 'ver mais';
 }
 
 // Botões do menu responsivo

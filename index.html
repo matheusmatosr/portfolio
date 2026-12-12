@@ -124,7 +124,7 @@
         <section class="s-projetos secao-alt">
             <div class="projetos" id="projetos">
                 <h1 data-anima="up">Principais Projetos</h1>
-                <div class="container-projetos" data-anima="up">
+                <div class="container-projetos" id="lista-projetos" data-anima="up">
                     <!-- barbearia -->
                     <div class="projeto-card">
                         <a class="projeto-img" href="https://sistema-barbearia-vertex.vercel.app/" target="_blank">
@@ -176,11 +176,9 @@
                             <a class="botao" href="https://stockbebidas.vercel.app/" target="_blank">Acessar projeto <i class="bi bi-arrow-up-right"></i></a>
                         </div>
                     </div>
-                </div>
-                <!---------------- projetos escondidos ----------------->
-                <div class="container-projetos" id="div-escondido">
+                    <!---------------- projetos escondidos (ver mais) ----------------->
                     <!-- oficina -->
-                    <div class="projeto-card">
+                    <div class="projeto-card projeto-extra">
                         <a class="projeto-img" href="https://autotech-oficina.vercel.app/" target="_blank">
                             <img src="src/img/autoTech.png" alt="Sistema de oficina">
                         </a>
@@ -196,25 +194,8 @@
                             <a class="botao" href="https://autotech-oficina.vercel.app/" target="_blank">Acessar projeto <i class="bi bi-arrow-up-right"></i></a>
                         </div>
                     </div>
-                    <!-- rotinas -->
-                    <div class="projeto-card">
-                        <a class="projeto-img" href="https://github.com/matheusmatosr/gestao_de_rotina" target="_blank">
-                            <img src="src/img/sistemaRotinas.png" alt="Sistema de rotinas">
-                        </a>
-                        <div class="projeto-corpo">
-                            <h3>Sistema de Rotinas</h3>
-                            <p>Aplicação em C# para gestão de usuários e das rotinas e horários de cada um.</p>
-                            <ul class="projeto-destaques">
-                                <li><i class="bi bi-check-circle-fill"></i> Login e cadastro</li>
-                                <li><i class="bi bi-check-circle-fill"></i> Rotinas por usuário</li>
-                                <li><i class="bi bi-check-circle-fill"></i> Banco SQLite</li>
-                            </ul>
-                            <ul class="tags"><li>C#</li><li>SQLite</li></ul>
-                            <a class="botao" href="https://github.com/matheusmatosr/gestao_de_rotina" target="_blank">Ver no GitHub <i class="bi bi-arrow-up-right"></i></a>
-                        </div>
-                    </div>
                     <!-- chat online -->
-                    <div class="projeto-card">
+                    <div class="projeto-card projeto-extra">
                         <a class="projeto-img" href="https://github.com/matheusmatosr/chat-online" target="_blank">
                             <img src="src/img/chatOnline.png" alt="Chat Online">
                         </a>
@@ -230,8 +211,23 @@
                             <a class="botao" href="https://github.com/matheusmatosr/chat-online" target="_blank">Ver no GitHub <i class="bi bi-arrow-up-right"></i></a>
                         </div>
                     </div>
+                    <div class="projeto-card projeto-extra">
+                        <a class="projeto-img" href="https://github.com/matheusmatosr/gestao_de_rotina" target="_blank">
+                            <img src="src/img/sistemaRotinas.png" alt="Sistema de rotinas">
+                        </a>
+                        <div class="projeto-corpo">
+                            <h3>Sistema de Rotinas</h3>
+                            <p>Aplicação em C# para gestão de usuários e das rotinas e horários de cada um.</p>
+                            <ul class="projeto-destaques">
+                                <li><i class="bi bi-check-circle-fill"></i> Login e cadastro</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Rotinas por usuário</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Banco SQLite</li>
+                            </ul>
+                            <ul class="tags"><li>C#</li><li>SQLite</li></ul>
+                            <a class="botao" href="https://github.com/matheusmatosr/gestao_de_rotina" target="_blank">Ver no GitHub <i class="bi bi-arrow-up-right"></i></a>
+                        </div>
+                    </div>
                 </div>
-                <!---------------- projetos escondidos / end ----------------->
                 <div class="projetos-rodape" data-anima="up">
                     <button onclick="vermais()" id="ver" class="buttonVerMais">ver mais</button>
                     <button class="github" onclick="chamarGithub()"><i class="bi bi-github"></i> Repositórios no Github</button>
