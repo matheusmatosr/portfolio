@@ -518,11 +518,79 @@ input[type="checkbox"] {
     margin-right: 6px;
 }
 
-.projeto-corpo .botao {
+.projeto-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
     margin-top: auto;
-    align-self: flex-start;
-    padding: 10px 22px;
-    font-size: 14px;
+}
+
+.projeto-botoes .botao {
+    flex: 1 1 auto;
+    gap: 6px;
+    padding: 9px 12px;
+    border: 1px solid var(--cor-destaque);
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+/* botão secundário: só contorno, preenche no hover */
+.projeto-botoes .botao-codigo:not(:hover) {
+    background-color: transparent;
+    color: var(--cor-destaque);
+    box-shadow: none;
+}
+
+/* modal de projeto ainda não publicado */
+.aviso {
+    margin: auto;
+    width: min(420px, calc(100% - 40px));
+    padding: 32px 28px 28px;
+    text-align: center;
+    background-color: var(--cor-card);
+    color: var(--cor-texto);
+    border: 1px solid var(--cor-borda);
+    border-radius: 20px;
+    box-shadow: var(--sombra-forte);
+}
+
+.aviso[open] {
+    animation: aviso-entra 0.25s ease;
+}
+
+.aviso::backdrop {
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.aviso-icone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 64px;
+    height: 64px;
+    margin-bottom: 16px;
+    border-radius: 50%;
+    font-size: 28px;
+    color: var(--cor-destaque);
+    background-color: var(--cor-destaque-suave);
+}
+
+.aviso p {
+    font-size: 15px;
+    color: var(--cor-texto-suave);
+    margin-bottom: 22px;
+}
+
+.aviso strong {
+    color: var(--cor-texto);
+    font-weight: 600;
+}
+
+@keyframes aviso-entra {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
 }
 
 .projetos-rodape {
@@ -756,7 +824,7 @@ input[type="checkbox"] {
     background-color: var(--cor-fundo);
 }
 
-.dark .botao,
+.dark .botao:not(.botao-codigo),
 .dark .botao:hover,
 .dark .projetos #ver:hover,
 .dark .SobreMim button:hover,

@@ -7,6 +7,23 @@ function vermais() {
     ver.innerHTML = aberto ? 'ver menos' : 'ver mais';
 }
 
+// Aviso dos projetos ainda não publicados
+const avisoProjeto = document.getElementById('aviso-projeto');
+
+function abrirAviso(botao) {
+    const card = botao.closest('.projeto-card');
+    document.getElementById('aviso-nome').textContent = card.querySelector('h3').textContent;
+    document.getElementById('aviso-codigo').href = card.querySelector('.botao-codigo').href;
+    avisoProjeto.showModal();
+}
+
+// clicar fora do modal também fecha
+avisoProjeto.addEventListener('click', (e) => {
+    const area = avisoProjeto.getBoundingClientRect();
+    const dentro = e.clientX >= area.left && e.clientX <= area.right && e.clientY >= area.top && e.clientY <= area.bottom;
+    if (e.detail > 0 && !dentro) avisoProjeto.close();
+});
+
 // Botões do menu responsivo
 function openMenu() {
     document.querySelector(".menu-responsivo").style.height = '100%';

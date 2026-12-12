@@ -8,6 +8,11 @@
     .inicio h1 {
         font-size: 34px;
     }
+
+    .projetos .container-projetos {
+        padding: 0 24px;
+        gap: 20px;
+    }
 }
 
 @media (max-width: 960px) {
